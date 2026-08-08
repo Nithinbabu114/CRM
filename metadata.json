@@ -1,0 +1,8 @@
+{
+  "name": "Digital Marketing CRM",
+  "description": "A comprehensive CRM application for digital marketing with lead capture, email automation, audience segmentation, campaign tracking, and live chat support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
